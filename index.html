@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Productivity Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="nav-in">
+            <h2>My Productivity App</h2>
+            <div class="theme">
+                <h4>Change Theme</h4>
+            </div>
+        </div>
+    </nav>
+
+    <div id="main">
+
+        <!-- ================= HOME PAGE ================= -->
+        <section class="allElems">
+
+            <!-- HEADER -->
+            <header>
+                <div class="header1">
+                    <h1>Hello 👋</h1>
+                    <h2></h2>
+                    <h4></h4>
+                </div>
+
+                <div class="header2">
+                    <h2>--°C</h2>
+                    <h4>Condition</h4>
+                    <h3 class="precipitation">Heat Index</h3>
+                    <h3 class="humidity">Humidity</h3>
+                    <h3 class="wind">Wind</h3>
+                </div>
+            </header>
+
+            <!-- FEATURES -->
+            <div class="allFeatures">
+
+                <div class="elem" id="0">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" alt="">
+                    <h2>Todo List</h2>
+                </div>
+
+                <div class="elem" id="1">
+                    <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe" alt="">
+                    <h2>Daily Planner</h2>
+                </div>
+
+                <div class="elem" id="2">
+                    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="">
+                    <h2>Motivation</h2>
+                </div>
+
+                <div class="elem" id="3">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a" alt="">
+                    <h2>Pomodoro</h2>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= TODO LIST ================= -->
+        <section class="fullElem todo-list-fullpage">
+            <button class="back" id="0">Back</button>
+            <h2>Todo List</h2>
+
+            <div class="todo-container">
+
+                <div class="addTask">
+                    <form>
+                        <input id="task-input" type="text" placeholder="Task title" required>
+
+                        <textarea placeholder="Task details"></textarea>
+
+                        <div class="mark-imp">
+                            <input type="checkbox" id="check">
+                            <label for="check">Mark as Important</label>
+                        </div>
+
+                        <button>Add Task</button>
+                    </form>
+                </div>
+
+                <div class="allTask">
+                    <!-- Tasks will appear here -->
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= DAILY PLANNER ================= -->
+        <section class="fullElem daily-planner-fullpage">
+            <button class="back" id="1">Back</button>
+            <h2>Daily Planner</h2>
+
+            <div class="day-planner">
+                <!-- Planner slots via JS -->
+            </div>
+        </section>
+
+        <!-- ================= MOTIVATION ================= -->
+        <section class="fullElem motivational-fullpage">
+            <button class="back" id="2">Back</button>
+
+            <div class="motivation-fullPage-container">
+                <div class="motivation-container">
+
+                    <div class="motivation-wrapper">
+                        <div class="motivation-1">
+                            <h2>Quote of the Day</h2>
+                        </div>
+
+                        <div class="motivation-2">
+                            <h1>Loading...</h1>
+                        </div>
+
+                        <div class="motivation-3">
+                            <h2>Author</h2>
+                        </div>
+
+                        <img src="https://cdn-icons-png.flaticon.com/512/4202/4202843.png" alt="">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= POMODORO ================= -->
+        <section class="fullElem pomodoro-fullpage">
+            <button class="back" id="3">Back</button>
+            <h2>Pomodoro Timer</h2>
+
+            <div class="session">Work Session</div>
+
+            <div class="pomo-timer">
+                <h1>25:00</h1>
+                <button class="start-timer">Start</button>
+                <button class="pause-timer">Pause</button>
+                <button class="reset-timer">Reset</button>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
